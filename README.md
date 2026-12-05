@@ -48,7 +48,7 @@
 MatrixCloud · MatrixTalk · 웹 전화(브라우저)가 보내는 음성 패킷에 우선 처리 표시(DSCP)를 붙이는 Windows 정책을 관리하는 별도 프로그램입니다.
 사내망 · 와이파이 장비가 이 표시를 따르면 회선이 붐빌 때도 음성이 먼저 지나갑니다. 인터넷 구간에서는 표시가 지워질 수 있어 효과는 사내망 · 와이파이 구간에 한정됩니다.
 
-**내려받기**: [릴리스 목록](https://github.com/Hancheol-Jeong/matrix-softphone-releases/releases)에서 제목이 **Matrix QoS 도우미**인 릴리스 (현재 [0.4.0](https://github.com/Hancheol-Jeong/matrix-softphone-releases/releases/tag/qos-v0.4.0), 태그 `qos-v<버전>`).
+**내려받기**: [릴리스 목록](https://github.com/Hancheol-Jeong/matrix-softphone-releases/releases)에서 제목이 **Matrix QoS 도우미**인 릴리스 (현재 [0.4.1](https://github.com/Hancheol-Jeong/matrix-softphone-releases/releases/tag/qos-v0.4.1), 태그 `qos-v<버전>`).
 "Latest" 표시는 소프트폰 릴리스에만 붙으므로, QoS 도우미는 "최신 릴리스" 링크로 받을 수 없습니다.
 
 | 파일 | 용도 |
